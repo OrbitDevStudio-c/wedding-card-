@@ -1,7 +1,5 @@
 node_modules
 dist
-.env
-.env.local
 test-results
 playwright-report
 screenshots
@@ -16,3 +14,4 @@ GITHUB-SECURITY-AUDIT.md
 FINAL-PROJECT-REPORT.md
 # Gift images uploaded through the couple dashboard (stored by the API server)
 server/uploads
+config.bat
